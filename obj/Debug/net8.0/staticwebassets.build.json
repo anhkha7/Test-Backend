@@ -1,11 +1,12 @@
 {
   "Version": 1,
-  "Hash": "U3d12KmG4NMUZnW+lS7Cs/WSwfHNF1/j275gDdgpBXA=",
-  "Source": "BE",
-  "BasePath": "_content/BE",
+  "Hash": "I/bhNJV+gA1eiWFdduN7zoMK4qqti9oeHUTARV6sKOo=",
+  "Source": "BackendAPI",
+  "BasePath": "_content/BackendAPI",
   "Mode": "Default",
   "ManifestType": "Build",
   "ReferencedProjectsConfiguration": [],
   "DiscoveryPatterns": [],
-  "Assets": []
+  "Assets": [],
+  "Endpoints": []
 }

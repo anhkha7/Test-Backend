@@ -1,9 +1,12 @@
-namespace ProductAPI.Models
+using System.ComponentModel.DataAnnotations;
+
+public class User
 {
-    public class User
-    {
-        public string Username { get; set; } = string.Empty;
-        public string Password { get; set; } = string.Empty;
-        public string Role { get; set; } = string.Empty;
-    }
+    [Key]
+    public int Id { get; set; }
+    public string Username { get; set; }
+    public string Password { get; set; } // Lưu mật khẩu (đơn giản hoá cho bài thi)
+    public string FullName { get; set; }
+    public string Email { get; set; }
+    public string Role { get; set; } // "Admin" hoặc "User"
 }
